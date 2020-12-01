@@ -2,7 +2,9 @@
 
 ## Présentation du projet
 
-En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cepandant plusieurs facteur contribue a ce fait , en premier lieu l'evolution expenontielle des transport  
+En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cepandant plusieurs facteur contribue a ce fait , en premier lieu l'evolution expenontielle des transport principalement aerien avec la création de compagnie aerienne low-cost. 
+
+De ce fait a travers ce projet nous allons essayer de demontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l'atmosphére planétaire ainsi que la santé de l'homme
 
 ## jeu de donnés
 lien vers des jeux de données : 
