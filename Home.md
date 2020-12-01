@@ -9,6 +9,10 @@ lien vers des jeux de données :
  - https://www.airparif.fr/etat-air/bilan-annuel-cartes
  - https://www.gouvernement.fr/risques/pollution-de-l-air
  - https://atmo-france.org/les-donnees/
+ - https://data-atmoaura.opendata.arcgis.com/search?tags=indices
+ - https://data-atmoaura.opendata.arcgis.com/search?tags=%C3%A9missions
+ - https://data-atmoaura.opendata.arcgis.com/search?tags=mesures
+ - https://data-atmoaura.opendata.arcgis.com/search?tags=mod%C3%A9lisation
 
 ## membre du projet 
 
