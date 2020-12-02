@@ -17,7 +17,7 @@ lien vers des jeux de données :
  - https://data-atmoaura.opendata.arcgis.com/search?tags=mod%C3%A9lisation
  - https://aqicn.org/map/france/fr/
 
-## membre du projet 
+## membre du Groupe
 
 - Azoui Aymen p1612255 
 
