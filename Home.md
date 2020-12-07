@@ -11,7 +11,7 @@ De ce fait a travers ce projet nous allons essayer de demontrer cette évolution
 Cette visualisation a pour bute d'afficher le taux de pollution emmis par chaque vol ainsi que l'evolution du taux de gaz emis par les avions
 (:25 :75) dans certain région ou certain ville de France en relation avec le nombre de vol journalier ( par example demontrer que la crise du corona a eu un effet assez positif sur la qualité de l'air a cause de la baisse subite du nombre de vol journalier) 
 
-## jeu de donnés
+## jeu de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
  - https://www.airparif.fr/etat-air/bilan-annuel-cartes
  - https://www.gouvernement.fr/risques/pollution-de-l-air
@@ -32,7 +32,7 @@ Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue 
 
 ## Esquisses
 
-vous pouvez trouver les premières esquisses dans le dossier `init/esquisses` cependant cela ne représente pas forcément le rendu final du projet, ça représente seulement une idée sur le rendu 
+vous pouvez trouver les premières esquisses dans le dossier `init/esquisses` cependant cela ne représente pas forcément le rendu final du projet, ça représente seulement une idée sur le rendu final 
 
 ## membre du Groupe
 
