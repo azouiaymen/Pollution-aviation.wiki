@@ -4,7 +4,12 @@
 
 En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cepandant plusieurs facteur contribue a ce fait , en premier lieu l'evolution expenontielle des transport principalement aerien avec la création de compagnie aerienne low-cost. 
 
-De ce fait a travers ce projet nous allons essayer de demontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l'atmosphére planétaire ainsi que la santé de l'homme
+De ce fait a travers ce projet nous allons essayer de demontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l'atmosphére planétaire ainsi que la santé de l'homme et comment le traffic aerien a-t-il influencé la pollution de l'air
+
+### a qui s'adresse la visualisation 
+
+Cette visualisation a pour bute d'afficher le taux de pollution emmis par chaque vol ainsi que l'evolution du taux de gaz emis par les avions
+(:25 :75) dans certain région ou certain ville de France en relation avec le nombre de vol journalier ( par example demontrer que la crise du corona a eu un effet assez positif sur la qualité de l'air a cause de la baisse subite du nombre de vol journalier) 
 
 ## jeu de donnés
 lien vers des jeux de données : 
@@ -16,6 +21,18 @@ lien vers des jeux de données :
  - https://data-atmoaura.opendata.arcgis.com/search?tags=mesures
  - https://data-atmoaura.opendata.arcgis.com/search?tags=mod%C3%A9lisation
  - https://aqicn.org/map/france/fr/
+
+## Organisation
+
+Pour le moment les moyens que nous utilisons pour communiquer sont essentiellement discord ainsi que l'email de a fac.
+
+les sessions de travail hors tp seront lister ci dessous :
+
+Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du devlopement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
+
+## Esquisses
+
+vous pouvez trouver les premières esquisses dans le dossier `init/esquisses` cependant cela ne représente pas forcément le rendu final du projet, ça représente seulement une idée sur le rendu 
 
 ## membre du Groupe
 
