@@ -6,12 +6,12 @@ En France, malgré une tendance à l'amélioration de la qualité de l'air au co
 
 De ce fait a travers ce projet nous allons essayer de demontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l'atmosphére planétaire ainsi que la santé de l'homme et comment le traffic aerien a-t-il influencé la pollution de l'air
 
-### a qui s'adresse la visualisation 
+### À qui s'adresse la visualisation 
 
-Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque vol ainsi que l'evolution du taux de gaz emis par les avions
-(:25 :75) dans certain région ou certain ville de France en relation avec le nombre de vol journalier ( par example demontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifer les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
+Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque vol, ainsi que l'evolution du taux de gaz emis par les avions
+(PM25 NO2 NO3) dans certains régions ou certaines villes de France en relation avec le nombre de vol journalier ( par example demontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifer les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
 
-## jeu de donnés et Travaux important liés au projet
+## Jeu de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
  - https://www.airparif.fr/etat-air/bilan-annuel-cartes: 
    bilan annuel du taux de la repartitions de gaz differents(pousiere,No2,benzene en ile de france) sur plusieurs années
@@ -26,7 +26,7 @@ lien vers des jeux de données :
 
 ## Organisation
 
-Pour le moment les moyens que nous utilisons pour communiquer sont essentiellement discord ainsi que l'email de a fac.
+Pour le moment les moyens que nous utilisons pour communiquer sont essentiellement discord ainsi que la messagerie Lyon 1.
 
 les sessions de travail hors tp seront lister ci dessous :
 
