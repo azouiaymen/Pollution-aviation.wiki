@@ -11,12 +11,15 @@ De ce fait a travers ce projet nous allons essayer de démontrer cette évolutio
 Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque vol, ainsi que l’évolution du taux de gaz emis par les avions
 (PM25 NO2 NO3) dans certains régions ou certaines villes de France en relation avec le nombre de vol journalier ( par exemple démontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifier les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
 
+La visualisation s'adresse à des utilisateurs variés, allant de personnes simplement curieuses à d'éventuels professionels cherchant des données / réalisations pouvant servir de base à leurs travaux.
+
 ## Jeu de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
  - https://www.airparif.fr/etat-air/bilan-annuel-cartes: 
-   bilan annuel du taux de la repartirions de gaz différents (poussière,No2,benzène en ile de France) sur plusieurs années
+   bilan annuel du taux de la repartition de gaz différents (poussière,No2,benzène en ile de France) sur plusieurs années
    seul défaut c'est que ça représente la pollution que sur la région Parisienne.
- - https://www.gouvernement.fr/risques/pollution-de-l-air
+
+ - https://www.gouvernement.fr/risques/pollution-de-l-air 
  - https://atmo-france.org/les-donnees/
  - https://data-atmoaura.opendata.arcgis.com/search?tags=indices
  - https://data-atmoaura.opendata.arcgis.com/search?tags=%C3%A9missions
