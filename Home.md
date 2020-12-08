@@ -20,24 +20,22 @@ lien vers des jeux de données :
    seul défaut c'est que ça représente la pollution que sur la région Parisienne.
 
  - https://www.gouvernement.fr/risques/pollution-de-l-air 
- - https://atmo-france.org/les-donnees/
- - https://data-atmoaura.opendata.arcgis.com/search?tags=indices
- - https://data-atmoaura.opendata.arcgis.com/search?tags=%C3%A9missions
- - https://data-atmoaura.opendata.arcgis.com/search?tags=mesures
- - https://data-atmoaura.opendata.arcgis.com/search?tags=mod%C3%A9lisation
- - https://aqicn.org/data-platform/register/?fbclid=IwAR3zROhce7YKS473CZb0mpBUr8lehZsWnEGIk_wjajVQ705wtZY_uV5_avI: Ce site permet de télécharger gratuitement les bases de données, après l'authentification. Ce sont les données quotidiennes sur la qualité de l'air moyenne ( PM2.5, PM10, O3, NO2) pour différentes stations selon de différents laps de temps.
+
+ - https://atmo-france.org/les-donnees/ : ce jeu de données donne accès à de informations relatives à l'émission de polluants pour chaque région de france (accessibles en cliquant sur la dite région. Notre intention première est de réutiliser les données de chaue régions pour une visualisation ciblée sur les polluants émis par les avions. 
+
+ - https://aqicn.org/data-platform/register/?fbclid=IwAR3zROhce7YKS473CZb0mpBUr8lehZsWnEGIk_wjajVQ705wtZY_uV5_avI  donne accès à une base de données mondiale sur la qualité de l'air en sélectionnant une zone spécifique (ex: lyon périphérique, tunnel de la croix rousse), ffre plus de précision que la base précédente mais ne permet à priori pas de cibler les zones oû se concentrent les arrivages et départs aérien (pas possible de sélectionner de zone comme "Lyon St Exupéry par exemple".
 
 
 
 ## Projets semblables 
  - https://aqicn.org/map/france/fr/
-
+- https://eco-calculateur.dta.aviation-civile.gouv.fr/ calculateur en ligne une estimation d'émission de gazs à effet de serre par passager pour un trajet en avion donné. Les résultats sont résumés dans un tableau à doule entrée incluant l'émission totale (vol + production/distribution du carburant) et la proportion d'émission   
 
 ## Organisation
 
 Pour le moment les moyens que nous utilisons pour communiquer sont essentiellement discord ainsi que la messagerie Lyon 1.
 
-les sessions de travail hors tp seront lister ci dessous :
+les sessions de travail hors tp seront listées ci dessous :
 
 Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du développement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
 
