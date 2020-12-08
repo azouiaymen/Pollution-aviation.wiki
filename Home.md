@@ -21,7 +21,7 @@ lien vers des jeux de données :
 
  - https://www.gouvernement.fr/risques/pollution-de-l-air 
 
- - https://atmo-france.org/les-donnees/ : ce jeu de données donne accès à de informations relatives à l'émission de polluants pour chaque région de france (accessibles en cliquant sur la dite région. Notre intention première est de réutiliser les données de chaue régions pour une visualisation ciblée sur les polluants émis par les avions. 
+ - https://atmo-france.org/les-donnees/ : ce jeu de données donne accès à de informations relatives à l'émission de polluants pour chaque région de france (accessibles en cliquant sur ladite région). Notre intention première est de réutiliser les données de chaue régions pour une visualisation ciblée sur les polluants émis par les avions. 
 
  - https://aqicn.org/data-platform/register/?fbclid=IwAR3zROhce7YKS473CZb0mpBUr8lehZsWnEGIk_wjajVQ705wtZY_uV5_avI  donne accès à une base de données mondiale sur la qualité de l'air en sélectionnant une zone spécifique (ex: lyon périphérique, tunnel de la croix rousse), ffre plus de précision que la base précédente mais ne permet à priori pas de cibler les zones oû se concentrent les arrivages et départs aérien (pas possible de sélectionner de zone comme "Lyon St Exupéry par exemple".
 
