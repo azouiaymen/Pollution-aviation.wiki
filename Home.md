@@ -13,7 +13,9 @@ Cette visualisation a pour bute d'afficher le taux de pollution emmis par chaque
 
 ## jeu de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
- - https://www.airparif.fr/etat-air/bilan-annuel-cartes
+ - https://www.airparif.fr/etat-air/bilan-annuel-cartes: 
+   bilan annuel du taux de la repartitions de gaz differents(pousiere,No2,benzene en ile de france) sur plusieurs années
+   seul default c'est que ca represnte la pollution que sur la région Parisienne.
  - https://www.gouvernement.fr/risques/pollution-de-l-air
  - https://atmo-france.org/les-donnees/
  - https://data-atmoaura.opendata.arcgis.com/search?tags=indices
