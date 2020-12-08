@@ -2,14 +2,14 @@
 
 ## Présentation du projet
 
-En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cepandant plusieurs facteur contribue à ce fait , en premier lieu l'evolution expenontielle des transports principalement aerien avec la création de compagnie aerienne low-cost. 
+En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cependant plusieurs facteur contribue à ce fait , en premier lieu l’évolution exponentielle des transports principalement aerien avec la création de compagnie aerienne low-cost. 
 
 De ce fait a travers ce projet nous allons essayer de demontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l'atmosphére planétaire ainsi que la santé de l'homme et comment le traffic aerien a-t-il influencé la pollution de l'air
 
 ### À qui s'adresse la visualisation 
 
 Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque vol, ainsi que l'evolution du taux de gaz emis par les avions
-(PM25 NO2 NO3) dans certains régions ou certaines villes de France en relation avec le nombre de vol journalier ( par example demontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifer les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
+(PM25 NO2 NO3) dans certains régions ou certaines villes de France en relation avec le nombre de vol journalier ( par exemple demontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifer les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
 
 ## Jeu de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
@@ -30,7 +30,7 @@ Pour le moment les moyens que nous utilisons pour communiquer sont essentielleme
 
 les sessions de travail hors tp seront lister ci dessous :
 
-Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du devlopement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
+Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du développement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
 
 ## Esquisses
 
