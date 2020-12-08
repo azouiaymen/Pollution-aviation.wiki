@@ -25,7 +25,7 @@ lien vers des jeux de données :
  - https://data-atmoaura.opendata.arcgis.com/search?tags=%C3%A9missions
  - https://data-atmoaura.opendata.arcgis.com/search?tags=mesures
  - https://data-atmoaura.opendata.arcgis.com/search?tags=mod%C3%A9lisation
- - https://aqicn.org/data-platform/register/?fbclid=IwAR3zROhce7YKS473CZb0mpBUr8lehZsWnEGIk_wjajVQ705wtZY_uV5_avI : Ce site permet de télécharger gratuitement les bases de données, après l'authentification. Ce sont les données quotidiennes sur la qualité de l'air moyenne (    PM2.5, PM10, O3,NO2) pour différentes stations selon de différents laps de temps.
+ - https://aqicn.org/data-platform/register/?fbclid=IwAR3zROhce7YKS473CZb0mpBUr8lehZsWnEGIk_wjajVQ705wtZY_uV5_avI: Ce site permet de télécharger gratuitement les bases de données, après l'authentification. Ce sont les données quotidiennes sur la qualité de l'air moyenne ( PM2.5, PM10, O3, NO2) pour différentes stations selon de différents laps de temps.
 
 
 
