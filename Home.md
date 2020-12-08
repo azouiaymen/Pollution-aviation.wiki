@@ -2,20 +2,20 @@
 
 ## Présentation du projet
 
-En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cependant plusieurs facteur contribue à ce fait , en premier lieu l’évolution exponentielle des transports principalement aerien avec la création de compagnie aerienne low-cost. 
+En France, malgré une tendance à l'amélioration de la qualité de l'air au cours des vingt dernières années, les valeurs limites ne sont toujours pas respectées dans plusieurs zones. La pollution atmosphérique représente aujourd'hui le premier sujet de préoccupation environnementale des Français. Cependant plusieurs facteur contribue à ce fait , en premier lieu l’évolution exponentielle des transports principalement aérien avec la création de compagnie arienne low-cost. 
 
-De ce fait a travers ce projet nous allons essayer de demontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l'atmosphére planétaire ainsi que la santé de l'homme et comment le traffic aerien a-t-il influencé la pollution de l'air
+De ce fait a travers ce projet nous allons essayer de démontrer cette évolution ainsi que son impact sur la qualité de l'air et donc sur l’atmosphère planétaire ainsi que la santé de l'homme et comment le trafic aérien a-t-il influencé la pollution de l'air
 
 ### À qui s'adresse la visualisation 
 
-Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque vol, ainsi que l'evolution du taux de gaz emis par les avions
-(PM25 NO2 NO3) dans certains régions ou certaines villes de France en relation avec le nombre de vol journalier ( par exemple demontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifer les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
+Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque vol, ainsi que l’évolution du taux de gaz emis par les avions
+(PM25 NO2 NO3) dans certains régions ou certaines villes de France en relation avec le nombre de vol journalier ( par exemple démontrer que la crise du covid 19 a eu un effet assez positif sur la qualité de l'air à cause de la baisse subite du nombre de vol journalier) , identifier les types d'avions (types de moteurs) qui polluent le plus et proposer des alternatives.
 
 ## Jeu de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
  - https://www.airparif.fr/etat-air/bilan-annuel-cartes: 
-   bilan annuel du taux de la repartitions de gaz differents(pousiere,No2,benzene en ile de france) sur plusieurs années
-   seul default c'est que ca represnte la pollution que sur la région Parisienne.
+   bilan annuel du taux de la repartirions de gaz différents (poussière,No2,benzène en ile de France) sur plusieurs années
+   seul défaut c'est que ça représente la pollution que sur la région Parisienne.
  - https://www.gouvernement.fr/risques/pollution-de-l-air
  - https://atmo-france.org/les-donnees/
  - https://data-atmoaura.opendata.arcgis.com/search?tags=indices
