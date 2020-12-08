@@ -13,7 +13,7 @@ Cette visualisation a pour but d'afficher le taux de pollution emmis par chaque 
 
 La visualisation s'adresse à des utilisateurs variés, allant de personnes simplement curieuses à d'éventuels professionels cherchant des données / réalisations pouvant servir de base à leurs travaux.
 
-## Jeu de donnés et Travaux important liés au projet
+## Jeux de donnés et Travaux important liés au projet
 lien vers des jeux de données : 
  - https://www.airparif.fr/etat-air/bilan-annuel-cartes: 
    bilan annuel du taux de la repartition de gaz différents (poussière,No2,benzène en ile de France) sur plusieurs années
@@ -29,7 +29,9 @@ lien vers des jeux de données :
 
 ## Projets semblables 
  - https://aqicn.org/map/france/fr/
-- https://eco-calculateur.dta.aviation-civile.gouv.fr/ calculateur en ligne une estimation d'émission de gazs à effet de serre par passager pour un trajet en avion donné. Les résultats sont résumés dans un tableau à doule entrée incluant l'émission totale (vol + production/distribution du carburant) et la proportion d'émission   
+- https://eco-calculateur.dta.aviation-civile.gouv.fr/ 
+        Calculateur en ligne donnant une estimation d'émission de gazs à effet de serre par passager pour un trajet en avion donné. Les résultats sont résumés dans un tableau à doule entrée incluant l'émission totale (vol + production/distribution du carburant) et la part d'émission représentée par un passager dans ce total. Un défaut est le manque de visuel qui se limite à ce tableau dont les résultats seraient sûrement plus frappant sous la forme d'un diagramme (camembert ou similaire) allié à une représentation cartographique afin de permettre aux utilisateur d'éventuellement mieux évaluer la distance parcourue et les émissions en résultant.
+
 
 ## Organisation
 
