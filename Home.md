@@ -42,6 +42,34 @@ Pour le moment les moyens que nous utilisons pour communiquer sont essentielleme
 
 les sessions de travail hors tp seront listées ci dessous :
 
+#### 15/11/2020:
+
+- recherche de la base de donnés .
+- partage des taches .
+
+#### 25/11/2020:
+
+- recherche de projet semblable .
+- recherche de visualisation pouvant ressemblé a ce qu'on recherche.
+
+#### 30/11/2020:
+
+- document de cadrage.
+- réalisation de premiere esquisse pour le site.
+- mise en accord sur le type de representation qu'on va utiliser.
+- toujours a la recherche d'une base de donnés convenable vu le manque de base sur internet.
+
+#### 08/12/2020 : 
+
+- peer review.
+- premier html (squelette) sur lequelle va se baser le site.
+
+#### 20/12/2020 :
+
+- création d'une premiére base de donnés apres netoyage (en python) de ces derniére .
+- implementation de la page gitpages.
+- integration de jekyl sur cette derniére. 
+
 Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du développement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
 
 ## Esquisses
