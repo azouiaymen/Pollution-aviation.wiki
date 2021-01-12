@@ -95,7 +95,8 @@ les sessions de travail hors tp seront listées ci dessous :
 
 #### 12/01/2021 :
 
-- mise en page du git . 
+- mise en page du git .
+- merge du code dans la branch graphe en attendant la finalisation de la visualisation pour le merge dans le main .
 
 Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du développement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
 
