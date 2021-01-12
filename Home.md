@@ -70,6 +70,33 @@ les sessions de travail hors tp seront listées ci dessous :
 - implementation de la page gitpages.
 - integration de jekyl sur cette derniére. 
 
+#### 28/12/2020 :
+
+- premiére visualisation (carte de france) .
+- implementation d'un line chart .
+
+#### 31/12/2020 :
+
+- refonte du site , mise a jour du css ainsi que l'index.html .
+- modification de la visualisation car faute de donnés la visu n'avait pas beaucoup de sens .
+
+#### 02/01/2021 :
+
+- ajout de nouvelle base de donnés.
+- reimplementaion du line chart .
+- identation du code ainsi qu'un reformatage , création d'un fichier js a part.
+
+#### 09/01/2021 :
+
+- ajout de la fonctionnalité du zoom dans le shema.
+- finalisation de la carte de france .
+- ajout d'un ederniére visualisation en cours ( calculateur d'émission de carbonne ) .
+- début de rapport .
+
+#### 12/01/2021 :
+
+- mise en page du git . 
+
 Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du développement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
 
 ## Esquisses
