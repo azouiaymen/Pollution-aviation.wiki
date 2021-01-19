@@ -50,23 +50,23 @@ les sessions de travail hors tp seront listées ci dessous :
 #### 25/11/2020:
 
 - recherche de projet semblable .
-- recherche de visualisation pouvant ressemblé a ce qu'on recherche.
+- recherche des visualisations pouvant ressemblé à ce qu'on recherche.
 
 #### 30/11/2020:
 
 - document de cadrage.
 - réalisation de premiere esquisse pour le site.
 - mise en accord sur le type de representation qu'on va utiliser.
-- toujours a la recherche d'une base de donnés convenable vu le manque de base sur internet.
+- toujours à la recherche d'une base de donnés convenable vu le manque de base qui nous intéresse sur internet.
 
 #### 08/12/2020 : 
 
 - peer review.
-- premier html (squelette) sur lequelle va se baser le site.
+- premier html (squelette) sur lequel va se baser notre site.
 
 #### 20/12/2020 :
 
-- création d'une premiére base de donnés apres netoyage (en python) de ces derniére .
+- création d'une premiére base de données après netoyage (en python) de ces derniére .
 - implementation de la page gitpages.
 - integration de jekyl sur cette derniére. 
 
@@ -77,34 +77,44 @@ les sessions de travail hors tp seront listées ci dessous :
 
 #### 31/12/2020 :
 
-- refonte du site , mise a jour du css ainsi que l'index.html .
-- modification de la visualisation car faute de donnés la visu n'avait pas beaucoup de sens .
+- refonte du site , mise à jour du css ainsi que l'index.html .
+- modification de la visualisation car faute de donnés cette derniére n'avait pas beaucoup de sens .
 
 #### 02/01/2021 :
 
-- ajout de nouvelle base de donnés.
-- reimplementaion du line chart .
-- identation du code ainsi qu'un reformatage , création d'un fichier js a part.
+- ajout de nouvelle base de données.
+- réimplementaion du line chart .
+- identation du code ainsi qu'un reformatage , création d'un fichier js à part.
 
 #### 09/01/2021 :
 
-- ajout de la fonctionnalité du zoom dans le shema.
+- ajout de la fonctionnalité du zoom dans le schema.
 - finalisation de la carte de france .
-- ajout d'un ederniére visualisation en cours ( calculateur d'émission de carbonne ) .
+- ajout d'une derniére visualisation en cours ( calculateur d'émission de carbonne ) .
 - début de rapport .
 
 #### 12/01/2021 :
 
-- mise en page du git .
-- merge du code dans la branch graphe en attendant la finalisation de la visualisation pour le merge dans le main .
+- Mise en page du git .
+- Merge du code dans la branch graphe en attendant la finalisation de la visualisation pour le merge dans le main .
 
-Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations, cependant lors du développement du projet les taches de chacun seront plus spécifiées ( cela va être visible grâce au commit que chacun aura effectué).
+#### 13 janvier 2021 :
+
+- Soutenances.
+- Finir les changements demandés par le prof.
+- Finir le Rapport
+
+#### 20 janvier 2021 :
+- Séance de validation des changements
+
+#### 22 janvier 2021 :
+- Rendu final du projet
 
 ## Esquisses
 
 vous pouvez trouver les premières esquisses dans le dossier `init/esquisses` cependant cela ne représente pas forcément le rendu final du projet, ça représente seulement une idée sur le rendu final 
 
-## membre du Groupe
+## membres du Groupe
 
 - Azoui Aymen p1612255 
 
